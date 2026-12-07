@@ -15,6 +15,8 @@ const ProfileImage = ({ src, alt, className }) => {
 
 import './OurTeamPage.css';
 
+const regionStyle = { marginTop: '2px', fontSize: '0.85em', opacity: 0.75 };
+
 const OurTeamPage = () => {
   return (
     <main className="our-team-page">
@@ -46,7 +48,6 @@ const OurTeamPage = () => {
                 <p>Managing Director</p>
               </div>
             </div>
-
           </div>
         </div>
       </section>
@@ -85,6 +86,7 @@ const OurTeamPage = () => {
               </div>
               <h3>Bilal Abdul Kareem</h3>
               <p>Business Development Manager</p>
+              <p style={regionStyle}>UAE</p>
             </div>
 
             <div className="team-member">
@@ -93,6 +95,7 @@ const OurTeamPage = () => {
               </div>
               <h3>Ajmal Abubakr</h3>
               <p>Business Development Manager</p>
+              <p style={regionStyle}>Qatar</p>
             </div>
 
             <div className="team-member">
@@ -101,12 +104,21 @@ const OurTeamPage = () => {
               </div>
               <h3>Sabeel Hashim</h3>
               <p>Business Development Manager</p>
+              <p style={regionStyle}>KSA</p>
+            </div>
+
+            <div className="team-member">
+              <div className="member-image-wrapper">
+                <ProfileImage src="/our team/ashish.png" alt="Ashish" />
+              </div>
+              <h3>Ashish</h3>
+              <p>Business Development Manager</p>
+              <p style={regionStyle}>India</p>
             </div>
           </div>
 
           <h2 className="team-heading" style={{ marginTop: '40px' }}>W SQUAD - WEB TEAM</h2>
           <div className="team-grid w-squad-grid">
-
             <div className="team-member">
               <div className="member-image-wrapper">
                 <ProfileImage src="/our team/fidha.png?v=2" alt="Fidha Fathima" />
@@ -133,10 +145,9 @@ const OurTeamPage = () => {
 
             <div className="team-member">
               <div className="member-image-wrapper">
-                <ProfileImage src="/our team/rojin.png" alt="Rojin" />
+                <ProfileImage src="/our team/rojin.png" alt="Rojin Roy" />
               </div>
-              <h3>Rojin Roy
-              </h3>
+              <h3>Rojin Roy</h3>
               <p>Junior Web Developer</p>
             </div>
           </div>
@@ -148,12 +159,12 @@ const OurTeamPage = () => {
                 <ProfileImage src="/our team/richard new.png" alt="Richard Denny" />
               </div>
               <h3>Richard Denny</h3>
-              <p>Multi Media Designer</p>
+              <p>Multimedia Designer</p>
             </div>
 
             <div className="team-member">
               <div className="member-image-wrapper">
-                <ProfileImage src="/our team/harinadanp.png?v=2" alt="Harinandan P" />
+                <ProfileImage src="/our team/harinadanp.png?v=2" alt="P Harinandanan" />
               </div>
               <h3>P Harinandanan</h3>
               <p>Graphical Designer</p>
@@ -161,7 +172,7 @@ const OurTeamPage = () => {
 
             <div className="team-member">
               <div className="member-image-wrapper">
-                <ProfileImage src="/our team/syam.png" alt="Syam" />
+                <ProfileImage src="/our team/syam.png" alt="Syam K V" />
               </div>
               <h3>Syam K V</h3>
               <p>Graphical Designer</p>
@@ -169,10 +180,18 @@ const OurTeamPage = () => {
 
             <div className="team-member">
               <div className="member-image-wrapper">
+                <ProfileImage src="/our team/Ijlan.jpeg" alt="Ijlan" />
+              </div>
+              <h3>Ijlan</h3>
+              <p>3D Animator</p>
+            </div>
+
+            <div className="team-member">
+              <div className="member-image-wrapper">
                 <ProfileImage src="/our team/salman.png" alt="Salman Faris" />
               </div>
               <h3>Salman Faris</h3>
-              <p>Video Editor</p>
+              <p>Cameraman cum Video Editor</p>
             </div>
 
             <div className="team-member">
@@ -182,44 +201,44 @@ const OurTeamPage = () => {
               <h3>Aswanth M</h3>
               <p>Video Editor</p>
             </div>
-
-            <div className="team-member">
-              <div className="member-image-wrapper">
-                <ProfileImage src="/our team/Ijlan.jpeg" alt="Ijlan" />
-              </div>
-              <h3>Ijlan</h3>
-              <p>Junior Modeler and Animator</p>
-            </div>
           </div>
 
-          <h2 className="team-heading" style={{ marginTop: '40px' }}>D SQUAD - DIGITAL MARKETING TEAM</h2>
+          <h2 className="team-heading" style={{ marginTop: '40px' }}>G SQUAD - GROWTH MANAGEMENT TEAM</h2>
           <div className="team-grid d-squad-grid">
             <div className="team-member">
               <div className="member-image-wrapper">
                 <ProfileImage src="/our team/Aswathi.png?v=4" alt="Aswathi Unnikrishnan" />
               </div>
               <h3>Aswathi Unnikrishnan</h3>
-              <p>Senior SEO Specialist</p>
+              <p>Senior SEO Manager</p>
             </div>
 
             <div className="team-member">
               <div className="member-image-wrapper">
-                <ProfileImage src="/our team/musliha.png?v=2" alt="Musliha" />
+                <ProfileImage src="/our team/misriya.png" alt="Nafeesath Misriya Haris" />
+              </div>
+              <h3>Nafeesath Misriya Haris</h3>
+              <p>Digital Marketing Manager</p>
+            </div>
+
+            <div className="team-member">
+              <div className="member-image-wrapper">
+                <ProfileImage src="/our team/sambruda.png" alt="Sambruda" />
+              </div>
+              <h3>Fathimathul Sambruda</h3>
+              <p>Social Media Manager</p>
+            </div>
+
+            <div className="team-member">
+              <div className="member-image-wrapper">
+                <ProfileImage src="/our team/musliha.png?v=2" alt="Musliha Fathima" />
               </div>
               <h3>Musliha Fathima</h3>
               <p>Performance Marketer</p>
             </div>
-
-            <div className="team-member">
-              <div className="member-image-wrapper">
-                <ProfileImage src="/our team/misriya.png" alt="Misriya" />
-              </div>
-              <h3>Nafeesath Misriya Haris</h3>
-              <p>Digital Marketing Cordinator</p>
-            </div>
           </div>
 
-          <h2 className="team-heading" style={{ marginTop: '40px' }}>Accounts Admin HR</h2>
+          <h2 className="team-heading" style={{ marginTop: '40px' }}>A SQUAD - ADMIN TEAM</h2>
           <div className="team-grid" style={{ marginBottom: '40px', justifyContent: 'center' }}>
             <div className="team-member">
               <div className="member-image-wrapper">
@@ -231,10 +250,18 @@ const OurTeamPage = () => {
 
             <div className="team-member">
               <div className="member-image-wrapper">
+                <ProfileImage src="/our team/sajad.png" alt="Sajad MK" />
+              </div>
+              <h3>Sajad MK</h3>
+              <p>Chief Accountant</p>
+            </div>
+
+            <div className="team-member">
+              <div className="member-image-wrapper">
                 <ProfileImage src="/our team/shamila.png" alt="Shamila M" />
               </div>
               <h3>Shamila M</h3>
-              <p className="team-role-nowrap">Asst. Manager - Accounts | Admin | HR</p>
+              <p className="team-role-nowrap">Asst. HR | Admin | Accounts</p>
             </div>
           </div>
         </div>
