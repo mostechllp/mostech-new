@@ -225,7 +225,7 @@ const OurTeamPage = () => {
               <div className="member-image-wrapper">
                 <ProfileImage src="/our team/sambruda.png" alt="Sambruda" />
               </div>
-              <h3>Sambruda</h3>
+              <h3>Fathimathul Sambruda</h3>
               <p>Social Media Manager</p>
             </div>
 
