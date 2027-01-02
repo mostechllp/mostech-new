@@ -156,14 +156,6 @@ const OurTeamPage = () => {
           <div className="team-grid">
             <div className="team-member">
               <div className="member-image-wrapper">
-                <ProfileImage src="/our team/richard new.png" alt="Richard Denny" />
-              </div>
-              <h3>Richard Denny</h3>
-              <p>Multimedia Designer</p>
-            </div>
-
-            <div className="team-member">
-              <div className="member-image-wrapper">
                 <ProfileImage src="/our team/harinadanp.png?v=2" alt="P Harinandanan" />
               </div>
               <h3>P Harinandanan</h3>
